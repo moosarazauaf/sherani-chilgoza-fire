@@ -1,0 +1,21 @@
+{
+ "area_ha_by_threshold": {
+  "0.1": 4455.7,
+  "0.27": 1267.3,
+  "0.44": 134.0
+ },
+ "dnbr_seasonal_control_mean": 0.0029,
+ "scar_ha": 4455.7,
+ "hansen_loss_2022_2023_in_scar_ha": 0.3,
+ "hansen_treecover2000_ge10_in_scar_ha": 347.2,
+ "hansen_treecover2000_mean_in_scar": 2.5,
+ "mcd64a1_in_scar_ha": 2998.7,
+ "mcd64a1_total_roi_ha": 3701.1,
+ "worldcover2021_share_in_scar": {
+  "20": 0.571,
+  "30": 0.303,
+  "10": 0.119,
+  "40": 0.004,
+  "60": 0.003
+ }
+}

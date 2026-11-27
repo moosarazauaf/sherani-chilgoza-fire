@@ -1,0 +1,71 @@
+{
+ "burned_ha": {
+  "0.1": 4455.7,
+  "0.27": 1267.3,
+  "0.44": 134.0
+ },
+ "hansen_loss_in_scar_ha": 0.3,
+ "hansen_treecover2000_mean_in_scar_pct": 2.5,
+ "mcd64a1_in_scar_ha": 2998.7,
+ "worldcover_2021_in_scar": {
+  "20": 0.571,
+  "30": 0.303,
+  "10": 0.119,
+  "40": 0.004,
+  "60": 0.003
+ },
+ "radar_excess_db": {
+  "VV": {
+   "2021": {
+    "Low severity": -0.07,
+    "Moderate": -0.12,
+    "High": -0.14
+   },
+   "2022": {
+    "Low severity": 0.33,
+    "Moderate": 0.54,
+    "High": 0.89
+   }
+  },
+  "VH": {
+   "2021": {
+    "Low severity": 0.06,
+    "Moderate": 0.03,
+    "High": 0.06
+   },
+   "2022": {
+    "Low severity": 0.13,
+    "Moderate": 0.21,
+    "High": 0.23
+   }
+  }
+ },
+ "ndvi_margin_over_unburned": {
+  "Low severity": {
+   "pre_fire_mean": 0.033,
+   "2022": -0.039,
+   "2023": 0.006,
+   "2024": -0.004,
+   "2025": -0.017
+  },
+  "Moderate": {
+   "pre_fire_mean": 0.107,
+   "2022": -0.044,
+   "2023": 0.062,
+   "2024": 0.039,
+   "2025": 0.004
+  },
+  "High": {
+   "pre_fire_mean": 0.234,
+   "2022": -0.02,
+   "2023": 0.154,
+   "2024": 0.12,
+   "2025": 0.092
+  }
+ },
+ "ndvi_margin_lost_by_2025": {
+  "Low severity": 0.05,
+  "Moderate": 0.103,
+  "High": 0.142
+ }
+}
